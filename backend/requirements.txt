@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pyttsx3
+pyzmq
+requests
+google-genai
+SpeechRecognition
+pydub
+ffmpeg-python
